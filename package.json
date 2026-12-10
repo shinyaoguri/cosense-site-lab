@@ -12,14 +12,14 @@
     "doctor": "cosense-site doctor"
   },
   "dependencies": {
-    "@cosense-site-kit/astro": "^0.2.1",
-    "@cosense-site-kit/cli": "^0.1.12",
-    "@cosense-site-kit/core": "^0.4.2",
-    "@cosense-site-kit/theme-utils": "^0.5.1",
-    "astro": "^7.3.2",
-    "pagefind": "^1.5.2",
-    "yaml": "^2.6.0",
-    "zod": "^4.5.2"
+    "@cosense-site-kit/astro": "^0.2.4",
+    "@cosense-site-kit/cli": "^0.1.15",
+    "@cosense-site-kit/core": "^0.4.8",
+    "@cosense-site-kit/theme-utils": "^0.5.3",
+    "astro": "^7.4.14",
+    "pagefind": "^1.6.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
   },
   "overrides": {
     "esbuild": ">=0.28.1",
